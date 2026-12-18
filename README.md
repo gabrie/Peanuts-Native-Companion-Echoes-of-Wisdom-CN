@@ -10,3 +10,9 @@
 - sha256：`49fea69dc351a4a5fead705aa227ea032585f95b162329928de9b5cde7693a04`
 
 安装：游戏长按 → Add-ons → Install → Dual screen mods，选 zip。
+
+下载：`EchoesOfWisdom-1.0.3-official-lite.dsmod.zip.b64` 是 zip 的 base64 文本，解码还原：
+
+```sh
+base64 -d EchoesOfWisdom-1.0.3-official-lite.dsmod.zip.b64 > EchoesOfWisdom-1.0.3-official-lite.dsmod.zip
+```
