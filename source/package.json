@@ -1,0 +1,25 @@
+{
+ "format": 1,
+ "type": "dual-screen-mod",
+ "title_id": "01008CF01BAAC000",
+ "name": "Echoes of Wisdom companion",
+ "version": "1.0.3",
+ "min_runtime": 22,
+ "requires_module": true,
+ "module": {
+  "abi": 1,
+  "build_ids": [
+   "9F221E1AFA65BA5443E955158AB97DA871E5E41F000000000000000000000000"
+  ],
+  "libraries": {
+   "linux-x86_64": {
+    "path": "modules/linux-x86_64/01008CF01BAAC000.so",
+    "sha256": "11e964290c7c5254394905e2c29516293978f9276b031ad31b0d401936e106a8"
+   },
+   "android-arm64-v8a": {
+    "path": "modules/android-arm64-v8a/01008CF01BAAC000.so",
+    "sha256": "153f1c8ffe00c8911200594cb0d0c21c66c1f7388381f1c412ad13ef682662a7"
+   }
+  }
+ }
+}
