@@ -23,3 +23,14 @@ base64 -d EchoesOfWisdom-1.0.3-official-lite.dsmod.zip.b64 > EchoesOfWisdom-1.0.
 - **不能拿旧源码自编**：曾用本地旧 checkout（2026-12-07）自编 companion，旷野之息包被宿主拒绝、智慧再现碰巧能跑。按规矩改回官方发布包 1.0.3 为底，只改 manifest 画布/布局到 1280×960（1240×1080 与宽屏 1440×1080 两种布局都适配），模块字节原样。
 - **画布尺寸漏改**：第一版布局缩放了但 canvas_w/h 仍是 1240×1080，实机发现后修正，并把 zip 从设备拉回解包校验 canvas 1280×960。
 - **代码修改存档**：无模块代码修改；改动只有 manifest，最终版 manifest 补传在 `source/manifest.json`。companion 文字读游戏本地化，游戏切中文即中文显示。
+
+
+## 完整源码重建（2026-12-24）
+
+此前本地源码文件夹已删，仓库只有成品包和部分改动记录。现按官方源码
+（igawa6/eden-duo-companions 基线 `14e09fb`，与交付版 1.0.3 的官方基线一致）
+加本汉化/适配改动记录重建完整源码：`source/` 下含 `native/`、`tools/`、
+`packages/EchoesOfWisdom/`、`docs/`，只收源码、不收编译过程文件。
+构建命令见 `source/BUILD.md`，克隆后按命令可直接编译出 `01008CF01BAAC000.so`（已实测）。
+重建产物功能与交付版一致，逐字节不保证相同。
+Ubuntu 本地源码文件夹与本仓库 main 一致。
