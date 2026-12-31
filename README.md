@@ -34,3 +34,7 @@ base64 -d EchoesOfWisdom-1.0.3-official-lite.dsmod.zip.b64 > EchoesOfWisdom-1.0.
 构建命令见 `source/BUILD.md`，克隆后按命令可直接编译出 `01008CF01BAAC000.so`（已实测）。
 重建产物功能与交付版一致，逐字节不保证相同。
 Ubuntu 本地源码文件夹与本仓库 main 一致。
+
+## 许可
+
+GPL-3.0，见 LICENSE。基于 igawa6/eden-duo-companions 官方包修改，上游项目同为 GPL-3.0。
